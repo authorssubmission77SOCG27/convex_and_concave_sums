@@ -17,17 +17,17 @@ This repository presents the code in SageMath and Python developped to explore t
 	- ```exact_to_approx_converter.py``` is used to convert the large exact dumps into a smaller dump of rounded values, to save space
 - ```lib/```
 	contains most functions related to the experiments
-	- ```best_records.py``` contains a simple module to store a dictionary of heaps ; we use it to record the best values for different stastistics when reading the dumps of the experiments. This helps rendering the code more readable.
-	- ```dump_stats.py``` is a module to save the dumps of the experiments in a compressed pickle files, as well as recording some of the already seen values to save some computation time
-	- ```parsechirotopedb.py``` is used to read the binary file from the database of chirotopes
+	- ```best_records.py``` contains a simple module to store a dictionary of heaps ; we use it to record the best values for different statistics when reading the dumps of the experiments. This helps making the code more readable to delay this part in a devoted module.
+	- ```dump_stats.py``` is a module to save the dumps of the experiments in a compressed pickle files, as well as recording some of the already seen values to save some computation time. There again, it is mostly used to separate this part from the rest of the code to make it more readable.
+	- ```parsechirotopedb.py``` is used to read the binary file from the database of chirotopes of Aichholzer and co-authors.
 	- ```polynomial_database_functions.py``` converts a polynomial saved in a numpy file to a SageMath polynomial.
-	- ```triangulation_polynomials_functions.py``` contains the mathematical functions to work with weak triangulations polynomials, in particular compute the weak triangulation polynomial of a convex sum
+	- ```triangulation_polynomials_functions.py``` contains the mathematical functions to work with weak triangulations polynomials, and in particular to compute the weak triangulation polynomial of a convex sum
 	- ```weak_triangulations_functions.py``` implements an adaptation of Alvarez and Seidel's Algorithm to compute the weak triangulation polynomial of a chirotope
 - ```./read_dumps.py```
-	a python code used to read the dumps of the different experiments
+  is a python code used to read the dumps of the different experiments
 - ```README.md```
 - ```standalone/.standalone_one_chirotope.py ```
-	a sagemath code to run all the experiments for one given rooted chirotope. It only relies on the chirotope db, not the precomputations nor any dump, so it can be run directly, after rebuilding the large file of chirotopes of size 10 (see quick start).
+  is a sagemath code to run all the experiments for one given rooted chirotope. It only relies on the chirotope db, not the precomputations nor any dump, so it can almost be run directly, after rebuilding the large file of chirotopes of size 10 (see quick start).
 
 ## Quick start
 
