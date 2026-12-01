@@ -58,7 +58,7 @@ will run from scratch the experiments on the rooted chirotope ```(2374662,1)``` 
 ### About Pickle
 The dumps of our experiments have been saved using ```pickle``` and ```gzip```. As ```pickle``` executes Python when unpickling files, the documentation warns about the fact that only data from a trusted source should be unpickled. To ensure the user about the safety of our code, we have implemented the following: 
 1) We provide in ```standalone/``` a way to run the experiments on a given chirotope from scratch, without relying on any dump and pickled file. This makes it possible to check by hand the values we obtained for a specific chirotope.
-2) To read the values obtained on the whole chirotope database without recomputing it, it is necessary to use ```pickle``` to read the dumps.  We have implemented the recommendation from the doc (https://docs.python.org/3/library/pickle.html#restricting-globals) and restricted the usage of pickle to only four safe Python types (```int,list,dict,decimal```).
+2) To read the values obtained on the whole chirotope database without recomputing them, it is necessary to use ```pickle``` to read the dumps.  We have followed the recommendation from the official doc (https://docs.python.org/3/library/pickle.html#restricting-globals) and restricted the usage of ```pickle``` to only four safe Python types (```int,list,dict,decimal```).
 
 ### Instructions to read the rounded values saved in this repository
 
