@@ -119,5 +119,5 @@ for i in range(0,k):
     print(f"\tT_{i+1}^(1/{npointsK}) = {decimal.Decimal(triangulations)**(1/decimal.Decimal(npointsK))}")
 
 print('\033[1m5) Asymptotics of concave sum of iterated convex sums, starting with a flipped Koch chain\033[0m')
-print(f"\t W_{K_2}(4,2)= {W42}")
-print(f"\t W_{K_2}(4,2)^1/{(npoints-2)*4}= {W42**(1/decimal.Decimal((npoints-2)*4))}")
+print(f"\t W_{{K_2}}(4,2)= {W42}")
+print(f"\t W_{{K_2}}(4,2)^1/{(npoints-2)*4}= {W42**(1/decimal.Decimal((npoints-2)*4))}")
