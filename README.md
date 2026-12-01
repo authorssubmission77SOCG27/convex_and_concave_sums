@@ -86,8 +86,8 @@ If *exact* values are needed, please launch the experiments first to create the 
 
 
 ## Launching the experiments
-### First step: precomputing the database of weak polynomials
-```./chirotope_to_polynomial.py``` takes two arguments, the size of chirotopes to be considered, and the index of the starting chirotope to be considered. It will then compute and save the weak triangulation polynomials of 100 000 chirotopes (for size 10 chirotopes), starting from the index given in argument. 
+### First step: precomputing the database of weak triangulation polynomials
+```./chirotope_to_polynomial.py``` takes two arguments, the size of chirotopes to be considered, and the index of the starting chirotope to be considered. It will then compute and save in a file the weak triangulation polynomials associated to the next x chirotopes, starting from the index given in argument, where x depends on the size of the database, typically x=100 000 for size 10 chirotope, and x=1000 for size 9 chirotopes.
 
 We compute these polynomials and save them in several numpy compressed files. The following command launches the full computation using 7 threads. From ```compute_polynomial_db/```:
  
@@ -95,7 +95,7 @@ We compute these polynomials and save them in several numpy compressed files. Th
 
 This should take a few hours. The final folder should be around 3.6GB.
 
-Note that this procedure computes and saves polynomial triangulations counting edge degrees instead of triangulation degrees. This means that the computed polynomials have an extra ```uv``` in factor. We remove this factor automatically during the conversion to a SageMath polynomial in  ```polynomial_database_functions.py```, and this is done manually in ```standalone_chirotope.py```. 
+Note that this procedure computes and saves a small variant of the weak triangulation polynomials, as it counts edge degrees instead of triangulation degrees. This means that the computed polynomials have an extra ```uv``` in factor. We remove this factor automatically during the conversion to a SageMath polynomial in  ```polynomial_database_functions.py```, and this is done manually in ```standalone_chirotope.py```. 
 
 
 ### Experiment 1: Asymptotics estimations
