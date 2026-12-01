@@ -39,7 +39,7 @@ class RestrictedUnpickler(pickle.Unpickler):
 
 parser = argparse.ArgumentParser()
 parser.add_argument("n_points", help="sizes of the considered chirotopes",type=int,choices=[8,9,10])
-parser.add_argument("-e", "--experiment", help="experiment stats to be converted",choices=["asymptotics","exact_convex_sums","koch_experiments"],default="asymptotics")
+parser.add_argument("-e", "--experiment", help="experiment stats to be read",choices=["asymptotics","exact_convex_sums","koch_experiments"],default="asymptotics")
 parser.add_argument("-a", "--approx", help="read from the approximation db instead of the exact",action='store_true')
 parser.add_argument("-r", "--record_size", help="number of optimal values to be stored, 10 by default",type=int,default=10)
 args=parser.parse_args()
