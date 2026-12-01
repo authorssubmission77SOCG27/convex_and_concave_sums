@@ -35,14 +35,14 @@ This repository presents the code in SageMath and Python developped to explore t
 
 Unfortunately, anonymous github is not compatible with files bigger than 8MB, and does not handle git lfs (for handling large files in repository); and github forbids files larger than 100MB for each file, so we had to make do. 
 
-First clone (or download) the repository:
+First clone (or download) the repository: (the repository size is about 5GB)
 
 	git clone https://github.com/authorssubmission77SOCG27/convex_and_concave_sums.git
 
 Then please rebuild the large file of chirotopes of size 10 of Aichholzer's database: 
 
 	cd chirotope_db;
-	cat otypes10.b16_part_* > otypes10.b16;
+	cat otypes10.b16_part_* > otypes10.b16 ;
 
 
 ### Launching a standalone experiment
