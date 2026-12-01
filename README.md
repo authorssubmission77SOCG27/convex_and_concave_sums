@@ -8,7 +8,7 @@ This repository presents the code in SageMath and Python developped to explore t
 - ```compute_polynomial_db/```
 	 contains the code to precompute the weak triangulation polynomials
 - ```draw/```
-	contains a code to draw a chirotope
+	contains a code to draw a chirotope from its points coordinates in Aichholzer's database
 - ```launch_experiments/```
 	contains the code to launch the experiments, as well as dumps of the (rounded) values we have obtained through these experiments (we only provide rounded dumps to save the space on this repository, but the code to launch the experiments computes exact values)
 	- ```asymptotics.py``` contains the code to run Experiment 1 (see below)
