@@ -11,6 +11,10 @@ This repository presents the code in SageMath and Python developped to explore t
 	contains a code to draw a chirotope
 - ```launch_experiments/```
 	contains the code to launch the experiments, as well as dumps of the (rounded) values we have obtained through these experiments (we only provide rounded dumps to save the space on this repository, but the code to launch the experiments computes exact values)
+	- ```asymptotics.py``` contains the code to run Experiment 1 (see below)
+	- ```exact_convex_sum.py``` contains the code to run Experiment 2 (see below)
+	- ```koch_experiment.py``` contains the code to run Experiment 3 (see below)
+	- ```exact_to_approx_converter.py``` is used to convert the large exact dumps into smaller and rounded ones for sharing
 - ```lib/```
 	contains most functions related to the experiments
 	- ```best_records.py``` contains a simple module to store a dictionary of heaps ; we use it to record the best values for different stastistics when reading the dumps of the experiments. This helps rendering the code more readable.
@@ -29,9 +33,13 @@ This repository presents the code in SageMath and Python developped to explore t
 
 ### Cloning the repository and rebuilding the database of chirotopes of size 10
 
-Unfortunately, anonymous github is not compatible with git lfs (for handling large files in repository), and github impose a limit of 100Mo for each file, so we had to make do. 
+Unfortunately, anonymous github is not compatible with files bigger than 8MB, and does not handle git lfs (for handling large files in repository); and github forbids files larger than 100MB for each file, so we had to make do. 
 
-After cloning / downloading this repository, please rebuild the large file of chirotopes of size 10 of Aichholzer's database: 
+First clone (or download) the repository:
+
+	git clone https://github.com/authorssubmission77SOCG27/convex_and_concave_sums.git
+
+Then please rebuild the large file of chirotopes of size 10 of Aichholzer's database: 
 
 	cd chirotope_db;
 	cat otypes10.b16_part_* > otypes10.b16;
@@ -87,7 +95,7 @@ We compute these polynomials and save them in several numpy compressed files. Th
  
 	seq -f'%.0f' 0 100000 14300000 | xargs -P 7 -n 1 ./chirotope_to_polynomial_db.py 10  > /dev/null &
 
-This should take a few hours. The precomputed files size should be around 3.6GB.
+This should take a few hours. The final folder should be around 3.6GB.
 
 Note that this procedure computes and saves polynomial triangulations counting edge degrees instead of triangulation degrees. This means that the computed polynomials have an extra ```uv``` in factor. We remove this factor automatically during the conversion to a SageMath polynomial in  ```polynomial_database_functions.py```, and this is done manually in ```standalone_chirotope.py```. 
 
@@ -97,7 +105,7 @@ From ```launch_experiments/```, to compute the exact values of W(4) and W(4,2) f
 
 	for i in {0..14}; do ./asymptotics.py 10 $(($i*10)) $((($i+1)*10))& done;
 
-These values are linked to the exponential growth of iterated convex sums. This should take a few hours. The size of the dumps should be less than 400Mo.
+These values are linked to the exponential growth of iterated convex sums. This should take a few hours. The size of the dumps should be less than 400Mo. In fact the rounded dumps we have provided in the ```approx``` folder are exact.
 
 ### Experiment 2: Exact convex sums
 
@@ -105,7 +113,7 @@ From ```launch_experiments/```, to compute the exact number of triangulations of
 
 	seq 0 143 | xargs -P 7 -n 1 ./exact_convex_sum.py 10 &
 
-This should take a long night on a modern computer. The size of the dumps should be around 65GB.
+This should take a long night on a modern computer. The size of the final dumps should be around 65GB.
 
 
 ### Experiment 3: Koch chains constructions
@@ -114,7 +122,7 @@ From ```launch_experiments/```, to compute the exact number of triangulations of
 	seq 0 143 | xargs -P 7 -n 1 ./koch_experiment.py 10
 
 
-This should take a lot of time (several days / weeks) depending on the computer, and the number of available cores. The size of the dumps should be around 11GB.
+This should take a lot of time (several days / weeks) depending on the computer, and the number of available cores. The size of the final dumps should be around 11GB.
 
 ### Rounding values to save some space
-The conversion from exact dumps to rounded ones that was used to provide the rounded values on thir repository is done using ```exact_to_approx_converter.py```
+The conversion from exact dumps to rounded ones that was used to provide the rounded values on this repository is done using ```exact_to_approx_converter.py```
