@@ -26,7 +26,7 @@ This repository presents the code in SageMath and Python developped to explore t
 - ```./read_dumps.py```
 	a python code used to read the dumps of the different experiments
 - ```README.md```
-- ```standalone/```
+- ```standalone/.standalone_one_chirotope.py ```
 	a sagemath code to run all the experiments for one given rooted chirotope. It is called standalone because it only relies on the chirotope db, not the precomputations nor any dump.
 
 ## Quick start
