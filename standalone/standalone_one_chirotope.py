@@ -60,7 +60,7 @@ W4=int(P(2)+2*P.diff()(2)) # W(4)
 P=polflip(u=2)
 W42=int(P(2)+2*P.diff()(2)) # W(4,2)
 
-print("\033[1m2) Asymptotics convex sums\033[0m")
+print("\033[1m2) Asymptotics exponential growth of iterated convex sums and concave sum of iterated convex sums \033[0m")
 print(f"\t W(4)= {W4}")
 print(f"\t W(4)^1/{npoints-2}= {W4**(1/decimal.Decimal(npoints-2))}")
 print(f"\t W(4,2)= {W42}")
