@@ -14,7 +14,7 @@ This repository presents the code in SageMath and Python developped to explore t
 	- ```asymptotics.py``` contains the code to run Experiment 1 (see below)
 	- ```exact_convex_sum.py``` contains the code to run Experiment 2 (see below)
 	- ```koch_experiment.py``` contains the code to run Experiment 3 (see below)
-	- ```exact_to_approx_converter.py``` is used to convert the large exact dumps into smaller and rounded ones for sharing
+	- ```exact_to_approx_converter.py``` is used to convert the large exact dumps into a smaller dump of rounded values, to save space
 - ```lib/```
 	contains most functions related to the experiments
 	- ```best_records.py``` contains a simple module to store a dictionary of heaps ; we use it to record the best values for different stastistics when reading the dumps of the experiments. This helps rendering the code more readable.
