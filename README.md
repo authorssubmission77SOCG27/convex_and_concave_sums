@@ -50,7 +50,9 @@ From folder ```standalone/```:
 
 	./standalone_one_chirotope.py 10 2374662 1
 
-will run from scratch the experiments on the rooted chirotope ```(2374662,1)``` in the database of chirotopes of size ```10```.
+will run from scratch the experiments on the rooted chirotope ```(2374662,1)``` in the database of chirotopes of size ```10```; and the following command will run the experiments on the rooted chirotope ```(657216, 1)```:
+
+	./standalone_one_chirotope.py 10 657216 1
 
 
 ## Reading the result dumps for the whole database of rooted chirotopes of size 10
