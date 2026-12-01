@@ -76,9 +76,13 @@ To read the dumps and show the 10 (rounded) largest triangulation numbers obtain
 
 Due to the size of the files, and the decompression cost, it can take a few minutes to read the dumps. 
 
-The program prints the 10 smallest/largest values obtained, as well as the complete list of rooted chirotopes realising them. To obtain the ```x``` largest/smallest values, we can add option ```-r x```.
+The program prints the 10 smallest/largest values obtained, as well as the complete list of rooted chirotopes realising them. To change the number of followed records, we can add option ```-r```. For instance:
 
-If exact values are needed, please launch the experiments first to create the complete dumps (see Section launching experiments), then remove option ```--approx``` to read from the dumps of the exact values.
+	./read_dumps.py 10 --approx -e asymptotics -r 20
+
+ will read the dumps and show the 20 smallest values of W(4).
+
+If *exact* values are needed, please launch the experiments first to create the complete dumps (see Section launching experiments), then remove option ```--approx``` to read from the dumps of the exact values.
 
 
 ## Launching the experiments
