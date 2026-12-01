@@ -89,7 +89,7 @@ If *exact* values are needed, please launch the experiments first to create the 
 ### First step: precomputing the database of weak polynomials
 ```./chirotope_to_polynomial.py``` takes two arguments, the size of chirotopes to be considered, and the index of the starting chirotope to be considered. It will then compute and save the weak triangulation polynomials of 100 000 chirotopes (for size 10 chirotopes), starting from the index given in argument. 
 
-We compute these polynomials and save them in several numpy compressed files. The following command launches the full computation using 7 threads. From ```compute_polynomial_db```:
+We compute these polynomials and save them in several numpy compressed files. The following command launches the full computation using 7 threads. From ```compute_polynomial_db/```:
  
 	seq -f'%.0f' 0 100000 14300000 | xargs -P 7 -n 1 ./chirotope_to_polynomial_db.py 10  > /dev/null &
 
