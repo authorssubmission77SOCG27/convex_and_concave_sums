@@ -53,7 +53,7 @@ From folder ```standalone/```:
 will run from scratch the experiments on the rooted chirotope ```(2374662,1)``` in the database of chirotopes of size ```10```.
 
 
-## Reading the dumps
+## Reading the result dumps for the whole database of rooted chirotopes of size 10
 
 ### About Pickle
 The dumps of our experiments have been saved using ```pickle``` and ```gzip```. As ```pickle``` executes Python when unpickling files, the documentation warns about the fact that only data from a trusted source should be unpickled. To ensure the user about the safety of our code, we have implemented the following: 
