@@ -6,7 +6,7 @@ This repository presents the code in SageMath and Python developped to explore t
 - ```chirotope_db/```
 	 contains some files from the db of chirotopes of Aichholzer's webpage http://www.ist.tugraz.at/aichholzer/research/rp/triangulations/ordertypes/ (we copy the relevant files for our experiment as the webpage is not working at the moment)
 - ```compute_polynomial_db/```
-	 contains a precomputation of the weak triangulation polynomials, as well as the code to precompute it
+	 contains the code to precompute the weak triangulation polynomials
 - ```draw/```
 	contains a code to draw a chirotope
 - ```launch_experiments/```
