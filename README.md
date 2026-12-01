@@ -52,12 +52,6 @@ From folder ```standalone/```:
 
 will run from scratch the experiments on the rooted chirotope ```(2374662,1)``` in the database of chirotopes of size ```10```.
 
-### Drawing a rooted chirotope
-From ```draw/```:
-
-	./draw_chirotope 10 2374662 --radial --unavoidable --root 1
-
-will save an image of the chirotope number ```2374662``` in the database of chirotopes of size ```10```. The root ```1``` will be colored in red. The unavavoidable edges are drawn with a light stroke, and the unavoidable edges following the radial order around the root are drawn with a thick stroke.
 
 ## Reading the dumps
 
@@ -126,3 +120,11 @@ This should take a lot of time (several days / weeks) depending on the computer,
 
 ### Rounding values to save some space
 The conversion from exact dumps to rounded ones that was used to provide the rounded values on this repository is done using ```exact_to_approx_converter.py```
+
+
+## Drawing a rooted chirotope
+From ```draw/```:
+
+	./draw_chirotope 10 2374662 --radial --unavoidable --root 1
+
+will save an image of the chirotope number ```2374662``` in the database of chirotopes of size ```10```. The root ```1``` will be colored in red. The unavavoidable edges are drawn with a light stroke, and the unavoidable edges following the radial order around the root are drawn with a thick stroke.
