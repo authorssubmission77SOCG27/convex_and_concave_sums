@@ -95,7 +95,7 @@ We compute these polynomials and save them in several numpy compressed files. Th
  
 	seq -f'%.0f' 0 100000 14300000 | xargs -P 7 -n 1 ./chirotope_to_polynomial_db.py 10  > /dev/null &
 
-This should take a few hours. The final folder should be around 3.6GB.
+This should take several hours, less than a day, depending on the number of cores. The final folder should be around 3.6GB.
 
 Note that this procedure computes and saves a small variant of the weak triangulation polynomials, that counts edge degrees instead of triangulation degrees. This means that the computed polynomials have an extra ```uv``` in factor. We remove this factor automatically during the conversion to a SageMath polynomial in  ```polynomial_database_functions.py```, and this is done manually in ```standalone_chirotope.py```. 
 
